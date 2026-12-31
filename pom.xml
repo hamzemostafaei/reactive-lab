@@ -32,6 +32,7 @@
         <module>reactive-lab-echo</module>
         <module>reactive-lab-non-blocking</module>
         <module>reactive-lab-hibernate-reactive</module>
+        <module>project-reactor</module>
     </modules>
 
 </project>
