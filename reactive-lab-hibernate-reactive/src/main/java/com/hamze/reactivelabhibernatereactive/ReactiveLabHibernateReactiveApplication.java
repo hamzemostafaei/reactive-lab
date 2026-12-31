@@ -1,12 +1,8 @@
 package com.hamze.reactivelabhibernatereactive;
 
-import org.hibernate.reactive.mutiny.Mutiny;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.context.annotation.Bean;
 
-import javax.persistence.EntityManagerFactory;
-import javax.persistence.Persistence;
 
 @SpringBootApplication
 public class ReactiveLabHibernateReactiveApplication {

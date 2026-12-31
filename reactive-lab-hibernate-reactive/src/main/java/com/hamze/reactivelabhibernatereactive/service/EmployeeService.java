@@ -8,9 +8,9 @@ import org.springframework.data.domain.Example;
 import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 
+@Slf4j
 @Service
 @RequiredArgsConstructor
-@Slf4j
 public class EmployeeService {
 
     private final EmployeeRepository employeeRepository;
